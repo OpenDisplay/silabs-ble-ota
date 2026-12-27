@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/OpenDisplay/silabs-ble-ota/compare/v0.1.0...v0.1.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* validate GBL magic and size before erasing the app slot ([65373cc](https://github.com/OpenDisplay/silabs-ble-ota/commit/65373ccf82480a20270092b0152eb5ba5b9e613a))
+
 ## 0.1.0 (2026-06-01)
 
 
