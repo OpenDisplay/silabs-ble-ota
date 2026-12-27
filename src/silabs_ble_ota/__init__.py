@@ -20,7 +20,7 @@ from __future__ import annotations
 from ._const import SilabsOTAError
 from .ota import perform_silabs_ota
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "perform_silabs_ota",
